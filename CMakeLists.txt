@@ -1,0 +1,4 @@
+add_executable(number_test_run deskfantest.cpp)
+target_link_libraries(number_test_run Number_lib)
+
+add_test(number_tester number_test_run)
